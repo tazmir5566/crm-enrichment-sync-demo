@@ -1,0 +1,10 @@
+{
+  "match_on": ["email", "domain"],
+  "fields": {
+    "work_email": "email", "company_domain": "domain", "company": "company_name",
+    "job_title": "title", "employee_band": "employee_band", "hq_country": "country"
+  },
+  "never_overwrite": ["email"],
+  "required_for_create": ["email", "company_name"],
+  "updated_col": "enriched_on"
+}

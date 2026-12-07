@@ -1,0 +1,56 @@
+{
+  "_mock": true,
+  "_note": "Synthetic mock CRM. Not a real system. Do not put real data here.",
+  "records": [
+    {
+      "id": "MOCK-0001",
+      "email": "amira.khan@northwind-demo.example",
+      "domain": "northwind-demo.example",
+      "company_name": "Northwind Demo",
+      "title": "",
+      "employee_band": "51-200",
+      "country": "Netherlands",
+      "updated_on": "2026-06-01"
+    },
+    {
+      "id": "MOCK-0002",
+      "email": "lee.park@harborworks.example",
+      "domain": "harborworks.example",
+      "company_name": "Harborworks",
+      "title": "Ops Lead",
+      "employee_band": "11-50",
+      "country": "Portugal",
+      "updated_on": "2026-11-20"
+    },
+    {
+      "id": "MOCK-0003",
+      "email": "sam.ortiz@brightcart.example",
+      "domain": "brightcart.example",
+      "company_name": "BrightCart",
+      "title": "CEO",
+      "employee_band": "201-500",
+      "country": "United States",
+      "updated_on": "2026-01-10"
+    },
+    {
+      "id": "MOCK-0004",
+      "email": "",
+      "domain": "oakline-demo.example",
+      "company_name": "Oakline Demo",
+      "title": "",
+      "employee_band": "",
+      "country": "",
+      "updated_on": ""
+    },
+    {
+      "id": "MOCK-0005",
+      "email": "jo.nguyen@oakline-demo.example",
+      "domain": "other-oakline.example",
+      "company_name": "Oakline Demo (dup)",
+      "title": "",
+      "employee_band": "",
+      "country": "",
+      "updated_on": ""
+    }
+  ]
+}

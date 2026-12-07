@@ -1,0 +1,9 @@
+work_email,company_domain,company,job_title,employee_band,hq_country,enriched_on
+amira.khan@northwind-demo.example,northwind-demo.example,Northwind Demo,Head of Logistics,51-200,Netherlands,2026-12-01
+lee.park@harborworks.example,harborworks.example,Harborworks,Operations Director,11-50,Portugal,2026-12-02
+sam.ortiz@brightcart.example,brightcart.example,BrightCart,CEO,201-500,United States,2026-12-03
+new.person@quietmeadow.example,quietmeadow.example,Quiet Meadow Labs,Founder,1-10,Bangladesh,2026-12-03
+jo.nguyen@oakline-demo.example,oakline-demo.example,Oakline Demo,Buyer,51-200,United Kingdom,2026-12-04
+sam.ortiz@brightcart.example,brightcart.example,BrightCart,CEO,201-500,United States,2026-12-03
+,,,,,,
+only.name@missing.example,,,Analyst,,,2026-12-05
