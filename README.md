@@ -61,7 +61,7 @@ row  8 reject   only.name@missing.example          missing required fields for c
 
 ## Tests
 
-20 tests cover each policy, protected fields, ambiguous matches, no mutation of inputs during planning, idempotence (a second plan after applying to the mock has nothing to create or update), the refusal paths, and a check that the source contains no network or email libraries. One of them caught a real bug during development (`newest_wins` overwrote when the CRM date was blank); it is fixed and covered.
+33 tests (20 core + 13 sandbox tests in `tests/test_sandbox.py`) cover a policy matrix with date edge cases, whitespace and Unicode values, domain-only matching, empty inputs, seeded random-input invariants (planning never mutates inputs; one decision per row; conflicts, skips and rejects write nothing; applying a row twice is a no-op), each policy, protected fields, ambiguous matches, no mutation of inputs during planning, idempotence (a second plan after applying to the mock has nothing to create or update), the refusal paths, and a check that the source contains no network or email libraries. One of them caught a real bug during development (`newest_wins` overwrote when the CRM date was blank); it is fixed and covered.
 
 ## Known limits
 
