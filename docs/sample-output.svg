@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 458" width="1200" height="458" role="img" aria-labelledby="t d">
+<title id="t">Demo output: Dry-run plan summary</title>
+<desc id="d">Dry-run plan summary. Demo output on synthetic data. Key figures: Incoming rows 8; Would create 1; Would update 1; Held for a person 2. Planned action per incoming row (nothing written): create 1; update 1; skip 2; conflict 2; reject 2.</desc>
+<rect width="1200" height="458" fill="#0A1728"/>
+<g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+<rect x="32" y="24" width="262" height="28" rx="14" fill="none" stroke="#45D4C3"/>
+<text x="48" y="43" font-size="14" font-weight="700" letter-spacing="1" fill="#45D4C3">DEMO OUTPUT · SYNTHETIC</text>
+<text x="308" y="43" font-size="15" fill="#A9B8CC">mock CRM, manual_review policy</text>
+<text x="32" y="92" font-size="26" font-weight="700" fill="#E8EEF5">Dry-run plan summary</text>
+<rect x="32" y="112" width="272" height="78" rx="8" fill="#102238" stroke="#24405F"/>
+<text x="48" y="152" font-size="34" font-weight="700" fill="#45D4C3">8</text>
+<text x="48" y="177" font-size="14" fill="#A9B8CC">Incoming rows</text>
+<rect x="320" y="112" width="272" height="78" rx="8" fill="#102238" stroke="#24405F"/>
+<text x="336" y="152" font-size="34" font-weight="700" fill="#45D4C3">1</text>
+<text x="336" y="177" font-size="14" fill="#A9B8CC">Would create</text>
+<rect x="608" y="112" width="272" height="78" rx="8" fill="#102238" stroke="#24405F"/>
+<text x="624" y="152" font-size="34" font-weight="700" fill="#45D4C3">1</text>
+<text x="624" y="177" font-size="14" fill="#A9B8CC">Would update</text>
+<rect x="896" y="112" width="272" height="78" rx="8" fill="#102238" stroke="#24405F"/>
+<text x="912" y="152" font-size="34" font-weight="700" fill="#45D4C3">2</text>
+<text x="912" y="177" font-size="14" fill="#A9B8CC">Held for a person</text>
+<text x="32" y="222" font-size="15" font-weight="600" fill="#E8EEF5">Planned action per incoming row (nothing written)</text>
+<text x="32" y="255" font-size="14" fill="#E8EEF5">create</text>
+<rect x="300" y="241" width="260" height="18" rx="3" fill="#45D4C3"/>
+<text x="570" y="255" font-size="14" fill="#E8EEF5">1</text>
+<text x="32" y="289" font-size="14" fill="#E8EEF5">update</text>
+<rect x="300" y="275" width="260" height="18" rx="3" fill="#45D4C3"/>
+<text x="570" y="289" font-size="14" fill="#E8EEF5">1</text>
+<text x="32" y="323" font-size="14" fill="#E8EEF5">skip</text>
+<rect x="300" y="309" width="520" height="18" rx="3" fill="#45D4C3"/>
+<text x="830" y="323" font-size="14" fill="#E8EEF5">2</text>
+<text x="32" y="357" font-size="14" fill="#E8EEF5">conflict</text>
+<rect x="300" y="343" width="520" height="18" rx="3" fill="#45D4C3"/>
+<text x="830" y="357" font-size="14" fill="#E8EEF5">2</text>
+<text x="32" y="391" font-size="14" fill="#E8EEF5">reject</text>
+<rect x="300" y="377" width="520" height="18" rx="3" fill="#45D4C3"/>
+<text x="830" y="391" font-size="14" fill="#E8EEF5">2</text>
+<text x="32" y="440" font-size="13" fill="#A9B8CC">Figures are counts produced by this repository's code on its own synthetic sample. Not client results.</text>
+</g></svg>
